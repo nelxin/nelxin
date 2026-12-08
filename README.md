@@ -1,29 +1,32 @@
 # NELXIN
-
 ### Explore. Engineer. Build.
 
-NELXIN is an independent technology and innovation brand focused on exploring emerging technologies, engineering practical solutions, and building meaningful digital products.
+NELXIN is an independent engineering brand focused on software development, technical exploration and practical engineering.
 
-We are interested in the technologies shaping tomorrow's digital world, from software engineering and backend systems to distributed computing and emerging technologies.
+The goal is to explore emerging technologies, experiment with ideas, build useful software and document the engineering process along the way.
 
-## What We Explore
+## Areas of Exploration
 
-- **Software Engineering** — Designing and building practical software solutions.
+- **Software Engineering** — Designing and developing practical software solutions.
 - **Backend Systems** — APIs, databases, system architecture and scalable services.
-- **Emerging Technologies** — Exploring new technologies and their real-world applications.
-- **Distributed Systems** — Understanding and engineering interconnected systems.
+- **Distributed Systems** — Exploring interconnected systems and distributed computing.
+- **Emerging Technologies** — Experimenting with new technologies and their real-world applications.
 
-## Our Approach
+## Engineering Approach
 
-We believe meaningful innovation begins with curiosity, develops through experimentation, and becomes valuable through engineering.
+Curiosity drives exploration. Experimentation develops understanding. Engineering turns ideas into working solutions.
 
-We learn, experiment, build, and share.
+NELXIN believes in learning through building, documenting the process and sharing useful technical knowledge.
 
-## Connect With Us
+## Projects & Experiments
 
-- **X:** [@nelxin_official](https://x.com/NELXIN)
-- **GitHub:** [@nelxin](https://github.com/nelxin)
+A growing collection of engineering projects, technical experiments and open-source work.
+
+## Connect
+
+- X: [@nelxin_official](https://x.com/nelxin_official)
+- GitHub: [@nelxin](https://github.com/nelxin)
 
 ---
 
-**NELXIN** — Explore. Engineer. Build.
+**NELXIN — Explore. Engineer. Build.**
